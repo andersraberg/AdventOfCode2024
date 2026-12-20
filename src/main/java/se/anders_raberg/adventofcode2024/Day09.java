@@ -52,8 +52,8 @@ public class Day09 {
         // Part 2
         List<Integer> diskMapPart2 = new ArrayList<>(diskMap);
         List<ContiguousBlocks> fileLocations = findFileLocations(diskMapPart2).reversed();
-		for (int i = 0; i < fileLocations.size(); i++) {
-			ContiguousBlocks file = fileLocations.get(i);
+        for (int i = 0; i < fileLocations.size(); i++) {
+            ContiguousBlocks file = fileLocations.get(i);
             Optional<ContiguousBlocks> firstLargeEnough = findFreeSpace(diskMapPart2).stream()
                     .filter(space -> file.size() <= space.size() && space.start < file.start).findFirst();
 

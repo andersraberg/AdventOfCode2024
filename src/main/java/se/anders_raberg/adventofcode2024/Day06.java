@@ -49,11 +49,11 @@ public class Day06 {
 
         public Direction turnRight() {
             return switch (this) {
-            case UP -> RIGHT;
-            case RIGHT -> DOWN;
-            case DOWN -> LEFT;
-            case LEFT -> UP;
-            default -> throw new IllegalArgumentException("Unexpected direction: " + this);
+                case UP -> RIGHT;
+                case RIGHT -> DOWN;
+                case DOWN -> LEFT;
+                case LEFT -> UP;
+                default -> throw new IllegalArgumentException("Unexpected direction: " + this);
             };
         }
     }
